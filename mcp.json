@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tencent-docs-openapi": {
+      "command": "node",
+      "args": ["/ABSOLUTE_PATH/tencent-docs-openapi-mcp/dist/index.js"],
+      "env": {
+        "TENCENT_DOCS_CLIENT_ID": "your_client_id",
+        "TENCENT_DOCS_CLIENT_SECRET": "your_client_secret",
+        "TENCENT_DOCS_REDIRECT_URI": "https://your-domain.com/callback",
+        "TENCENT_DOCS_SCOPE": "all"
+      }
+    }
+  }
+}

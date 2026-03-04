@@ -1,0 +1,32 @@
+{
+  "name": "tencent-docs-openapi-mcp",
+  "version": "0.1.0",
+  "description": "Tencent Docs OpenAPI MCP server (BYOK)",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "tencent-docs-openapi-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "tencent-docs",
+    "openapi"
+  ],
+  "author": "liusheng",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3"
+  }
+}
